@@ -1,0 +1,20 @@
+/* Tela Hoje. Dono: agente de telas 1. Classes com prefixo .hoje- */
+.hoje > .cartao,
+.hoje > .grade-2 { margin-top: 12px; }
+.hoje > .cartao + .cartao { margin-top: 12px; }
+.hoje-etiqueta { text-transform: uppercase; letter-spacing: 0.04em; font-size: 12px; margin-bottom: 4px; }
+.hoje-nome { font-size: 22px; font-weight: 700; letter-spacing: -0.01em; margin-bottom: 2px; }
+.hoje-botoes { margin-top: 14px; }
+.hoje-botoes .botao { flex: 1; }
+.hoje-comecar { margin-top: 16px; min-height: 56px; font-size: 18px; }
+.hoje-nota { margin: 12px 0 0; }
+.hoje-valor { font-size: 20px; font-weight: 700; margin-top: 6px; }
+.hoje-valor.muted { font-size: 16px; font-weight: 500; }
+.hoje-pequeno { margin-top: 4px; font-size: 12px; }
+.hoje-numeros .cartao { margin-top: 0; }
+.hoje-proximo-selo { margin-left: auto; color: var(--destaque); font-size: 14px; font-weight: 600; }
+.hoje-aberto { border: 1px solid var(--borda); }
+.hoje-backup { display: flex; align-items: center; gap: 12px; color: var(--alerta); }
+.hoje-backup-texto { flex: 1; color: var(--texto-2); font-size: 14px; }
+.hoje-backup .botao { min-height: 44px; padding: 0 14px; font-size: 15px; color: var(--texto); }
+.hoje-rotina { margin-top: 10px; width: 100%; }

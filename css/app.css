@@ -1,0 +1,136 @@
+/* Base visual do app de treino (tema escuro, grafite e verde-limão).
+   Arquivo comum: só o chat principal edita. Cada tela escreve o próprio CSS em
+   css/telas/<tela>.css, com classes prefixadas pelo nome da tela (.hoje-…, .treino-…). */
+
+:root {
+  color-scheme: dark;
+  --fundo: #0E0F12;
+  --cartao: #1A1C21;
+  --cartao-2: #22252B;
+  --borda: #2A2D34;
+  --texto: #F2F3F5;
+  --texto-2: #9BA1AB;
+  --texto-3: #6B717B;
+  --destaque: #C8F25A;
+  --sobre-destaque: #14170C;
+  --destaque-fraco: rgba(200, 242, 90, 0.14);
+  --alerta: #FF8A3D;
+  --perigo: #FF5A5F;
+  --raio: 14px;
+  --raio-p: 10px;
+  --fonte: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, system-ui, sans-serif;
+  --topo: env(safe-area-inset-top, 0px);
+  --base: env(safe-area-inset-bottom, 0px);
+  --altura-abas: 64px;
+}
+
+* { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+html, body { margin: 0; background: var(--fundo); color: var(--texto); font-family: var(--fonte); font-size: 16px; line-height: 1.4; -webkit-text-size-adjust: 100%; }
+body { min-height: 100dvh; overscroll-behavior-y: none; }
+button, input, select, textarea { font: inherit; color: inherit; }
+button, a { touch-action: manipulation; }
+button { cursor: pointer; }
+img, video, svg { display: block; max-width: 100%; }
+a { color: var(--destaque); }
+
+#tela { padding: calc(var(--topo) + 14px) 16px calc(var(--altura-abas) + var(--base) + 24px); max-width: 560px; margin: 0 auto; }
+body.tela-cheia #tela { padding-bottom: calc(var(--base) + 24px); }
+
+/* Abas de baixo */
+#abas { position: fixed; left: 0; right: 0; bottom: 0; display: flex; justify-content: space-around; padding: 8px 6px calc(var(--base) + 6px); background: rgba(14, 15, 18, 0.94); border-top: 0.5px solid var(--borda); backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px); z-index: 10; }
+body.tela-cheia #abas { display: none; }
+.aba { display: flex; flex-direction: column; align-items: center; gap: 3px; min-width: 60px; padding: 4px 6px; color: var(--texto-2); font-size: 11px; text-decoration: none; }
+.aba[aria-current="page"] { color: var(--destaque); }
+
+/* Texto */
+.titulo-tela { font-size: 28px; font-weight: 700; margin: 4px 0 2px; letter-spacing: -0.02em; }
+.subtitulo, .muted { color: var(--texto-2); font-size: 14px; }
+.rotulo { color: var(--texto-2); font-size: 13px; }
+.numero-grande { font-size: 40px; font-weight: 700; line-height: 1.05; color: var(--destaque); font-variant-numeric: tabular-nums; }
+.tabular { font-variant-numeric: tabular-nums; }
+.secao { margin: 24px 0 8px; font-size: 13px; font-weight: 600; color: var(--texto-2); text-transform: uppercase; letter-spacing: 0.04em; }
+
+/* Cartões e arranjos */
+.cartao { background: var(--cartao); border-radius: var(--raio); padding: 14px 16px; }
+.cartao + .cartao { margin-top: 10px; }
+.cartao-destaque { border: 1px solid var(--destaque); }
+.grade-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+.linha { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+.pilha { display: flex; flex-direction: column; gap: 10px; }
+
+/* Botões */
+.botao { display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 48px; padding: 0 18px; border-radius: 12px; border: 1px solid var(--borda); background: var(--cartao-2); color: var(--texto); font-size: 16px; font-weight: 600; text-decoration: none; }
+.botao:active { transform: scale(0.98); }
+.botao-primario { background: var(--destaque); color: var(--sobre-destaque); border-color: var(--destaque); }
+.botao-perigo { color: var(--perigo); }
+.botao-fantasma { background: none; border-color: transparent; color: var(--texto-2); }
+.botao-largo { width: 100%; }
+.botao-icone { width: 44px; height: 44px; min-height: 44px; padding: 0; border-radius: 12px; }
+.botao[disabled] { opacity: 0.45; }
+
+/* Listas */
+.lista { background: var(--cartao); border-radius: var(--raio); overflow: hidden; }
+.item-lista { display: flex; align-items: center; gap: 12px; width: 100%; padding: 13px 16px; border: 0; border-bottom: 0.5px solid var(--borda); background: none; color: inherit; text-align: left; text-decoration: none; font-size: 16px; }
+.item-lista:last-child { border-bottom: 0; }
+.item-lista .muted { margin-left: auto; }
+
+/* Campos */
+.campo { display: flex; flex-direction: column; gap: 6px; margin-bottom: 14px; }
+.campo > span { font-size: 13px; color: var(--texto-2); }
+input[type="text"], input[type="number"], input[type="search"], input[type="date"], select, textarea { width: 100%; min-height: 46px; padding: 10px 12px; border-radius: 12px; border: 1px solid var(--borda); background: var(--cartao-2); font-size: 16px; }
+textarea { min-height: 84px; resize: vertical; }
+input:focus, select:focus, textarea:focus { outline: 2px solid var(--destaque); outline-offset: 1px; }
+
+/* Passo (− valor +) */
+.passo { display: flex; align-items: center; justify-content: space-between; gap: 6px; background: var(--cartao); border-radius: 14px; padding: 6px; }
+.passo button { width: 52px; height: 52px; border-radius: 12px; border: 0; background: var(--cartao-2); font-size: 24px; display: flex; align-items: center; justify-content: center; }
+.passo .valor { text-align: center; font-size: 22px; font-weight: 700; font-variant-numeric: tabular-nums; }
+.passo .unidade { display: block; font-size: 12px; font-weight: 400; color: var(--texto-2); }
+
+/* Chips de filtro */
+.chips { display: flex; gap: 8px; overflow-x: auto; padding-bottom: 4px; scrollbar-width: none; }
+.chips::-webkit-scrollbar { display: none; }
+.chip { flex: none; padding: 8px 14px; border-radius: 999px; background: var(--cartao); border: 1px solid var(--borda); font-size: 14px; color: var(--texto-2); }
+.chip[aria-pressed="true"] { background: var(--destaque-fraco); border-color: var(--destaque); color: var(--destaque); }
+
+/* Estado vazio */
+.vazio { text-align: center; padding: 32px 16px; color: var(--texto-2); }
+.vazio svg { margin: 0 auto 10px; color: var(--texto-3); }
+
+/* Mídia do exercício. 4 quadros fazem o movimento: 1 (pausa) → 2 → 3 → 4 (pausa) → 3 → 2, em 2,4 s.
+   Troca seca (step-end): fundir duas imagens mostrava os dois desenhos ao mesmo tempo, como foto tremida.
+   Com 2 imagens, troca início e fim. */
+.midia-exercicio { position: relative; aspect-ratio: 4 / 3; background: #FFFFFF; border-radius: var(--raio); overflow: hidden; }
+.midia-exercicio img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; }
+.midia-exercicio.par img + img { animation: alternar-midia 2.6s step-end infinite; }
+.midia-exercicio.quadros img { opacity: 0; animation: 2.4s step-end infinite; }
+.midia-exercicio.quadros img:nth-child(1) { animation-name: quadro-1; }
+.midia-exercicio.quadros img:nth-child(2) { animation-name: quadro-2; }
+.midia-exercicio.quadros img:nth-child(3) { animation-name: quadro-3; }
+.midia-exercicio.quadros img:nth-child(4) { animation-name: quadro-4; }
+.midia-exercicio.sem-midia { background: var(--cartao); display: flex; align-items: center; justify-content: center; color: var(--texto-3); }
+@keyframes alternar-midia { 0% { opacity: 0; } 50% { opacity: 1; } }
+@keyframes quadro-1 { 0% { opacity: 1; } 25% { opacity: 0; } }
+@keyframes quadro-2 { 0% { opacity: 0; } 25% { opacity: 1; } 37.5% { opacity: 0; } 87.5% { opacity: 1; } }
+@keyframes quadro-3 { 0% { opacity: 0; } 37.5% { opacity: 1; } 50% { opacity: 0; } 75% { opacity: 1; } 87.5% { opacity: 0; } }
+@keyframes quadro-4 { 0% { opacity: 0; } 50% { opacity: 1; } 75% { opacity: 0; } }
+
+/* Avisos rápidos */
+#avisos { position: fixed; left: 16px; right: 16px; bottom: calc(var(--altura-abas) + var(--base) + 12px); display: flex; flex-direction: column; gap: 8px; z-index: 30; pointer-events: none; }
+body.tela-cheia #avisos { bottom: calc(var(--base) + 16px); }
+.aviso { pointer-events: auto; display: flex; align-items: center; gap: 10px; padding: 12px 14px; border-radius: 12px; border: 1px solid var(--borda); background: var(--cartao-2); font-size: 15px; animation: entrar-aviso 0.2s ease-out; }
+.aviso.erro { border-color: var(--perigo); }
+.aviso.ok { border-color: var(--destaque); }
+.aviso button { margin-left: auto; min-height: 36px; }
+@keyframes entrar-aviso { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
+
+/* Confirmação */
+.fundo-modal { position: fixed; inset: 0; display: flex; align-items: flex-end; justify-content: center; padding: 16px 16px calc(var(--base) + 16px); background: rgba(0, 0, 0, 0.6); z-index: 40; }
+.modal { width: 100%; max-width: 520px; padding: 18px; border-radius: 18px; background: var(--cartao); }
+.modal p { margin: 0 0 16px; font-size: 17px; }
+.modal .botao { flex: 1; }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+  .midia-exercicio.quadros img:first-child { opacity: 1; } /* sem animação, fica parado no quadro 1 */
+}

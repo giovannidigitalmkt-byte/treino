@@ -1,0 +1,15 @@
+/* Tela Ajustes. Dono: agente de telas 1. Classes com prefixo .ajustes- */
+.ajustes section .campo:last-child { margin-bottom: 0; }
+.ajustes-chips { flex-wrap: wrap; overflow: visible; }
+.ajustes-chips .chip { min-height: 44px; padding: 0 16px; font-size: 16px; }
+.ajustes-info { min-height: 28px; }
+.ajustes-valor { font-weight: 600; text-align: right; }
+.ajustes-dica { margin: 0; }
+.ajustes-restaurar { position: relative; overflow: hidden; cursor: pointer; }
+.ajustes-arquivo { position: absolute; inset: 0; width: 100%; height: 100%; opacity: 0; cursor: pointer; font-size: 16px; }
+.ajustes-bloco { margin-top: 16px; }
+.ajustes-aviso { display: flex; gap: 12px; align-items: flex-start; border: 1px solid var(--alerta); color: var(--alerta); }
+.ajustes-aviso svg { flex: none; margin-top: 2px; }
+.ajustes-aviso p { margin: 0; color: var(--texto); font-size: 15px; }
+.ajustes-creditos { min-height: 52px; }
+.ajustes-creditos svg { margin-left: auto; color: var(--texto-3); }

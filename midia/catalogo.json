@@ -1,0 +1,1452 @@
+{
+ "versao": 1,
+ "itens": [
+  {
+   "id": "supino-reto-barra",
+   "nome": "Supino reto com barra",
+   "grupo": "Peito",
+   "nomeEn": "Barbell bench press",
+   "midia": {
+    "tipo": "quadros",
+    "arquivos": [
+     "midia/supino-reto-barra-q1.png",
+     "midia/supino-reto-barra-q2.png",
+     "midia/supino-reto-barra-q3.png",
+     "midia/supino-reto-barra-q4.png"
+    ],
+    "fonte": "Wikimedia Commons (desenho da Everkinetic)",
+    "autor": "Everkinetic",
+    "licenca": "CC BY-SA 3.0",
+    "origem": "https://commons.wikimedia.org/wiki/File:Bench_press_1.svg",
+    "licencaUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "adaptacao": "Quadros 2 e 3 criados a partir dos desenhos originais, no mesmo traço, para mostrar o movimento."
+   }
+  },
+  {
+   "id": "supino-reto-halteres",
+   "nome": "Supino reto com halteres",
+   "grupo": "Peito",
+   "nomeEn": "Dumbbell bench press",
+   "midia": {
+    "tipo": "quadros",
+    "arquivos": [
+     "midia/supino-reto-halteres-q1.png",
+     "midia/supino-reto-halteres-q2.png",
+     "midia/supino-reto-halteres-q3.png",
+     "midia/supino-reto-halteres-q4.png"
+    ],
+    "fonte": "Wikimedia Commons (desenho da Everkinetic)",
+    "autor": "Everkinetic",
+    "licenca": "CC BY-SA 3.0",
+    "origem": "https://commons.wikimedia.org/wiki/File:Bench_press_dumbbell_1.svg",
+    "licencaUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "adaptacao": "Quadros 2 e 3 criados a partir dos desenhos originais, no mesmo traço, para mostrar o movimento."
+   }
+  },
+  {
+   "id": "supino-inclinado-barra",
+   "nome": "Supino inclinado com barra",
+   "grupo": "Peito",
+   "nomeEn": "Incline barbell bench press",
+   "midia": {
+    "tipo": "quadros",
+    "arquivos": [
+     "midia/supino-inclinado-barra-q1.png",
+     "midia/supino-inclinado-barra-q2.png",
+     "midia/supino-inclinado-barra-q3.png",
+     "midia/supino-inclinado-barra-q4.png"
+    ],
+    "fonte": "Wikimedia Commons (desenho da Everkinetic)",
+    "autor": "Everkinetic",
+    "licenca": "CC BY-SA 3.0",
+    "origem": "https://commons.wikimedia.org/wiki/File:Incline_bench_press_1.svg",
+    "licencaUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "adaptacao": "Quadros 2 e 3 criados a partir dos desenhos originais, no mesmo traço, para mostrar o movimento."
+   }
+  },
+  {
+   "id": "supino-inclinado-halteres",
+   "nome": "Supino inclinado com halteres",
+   "grupo": "Peito",
+   "nomeEn": "Incline dumbbell press",
+   "midia": {
+    "tipo": "quadros",
+    "arquivos": [
+     "midia/supino-inclinado-halteres-q1.png",
+     "midia/supino-inclinado-halteres-q2.png",
+     "midia/supino-inclinado-halteres-q3.png",
+     "midia/supino-inclinado-halteres-q4.png"
+    ],
+    "fonte": "Wikimedia Commons (desenho da Everkinetic)",
+    "autor": "Everkinetic",
+    "licenca": "CC BY-SA 3.0",
+    "origem": "https://commons.wikimedia.org/wiki/File:Dumbbell_incline_bench_press_1.svg",
+    "licencaUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "adaptacao": "Quadros 2 e 3 criados a partir dos desenhos originais, no mesmo traço, para mostrar o movimento."
+   }
+  },
+  {
+   "id": "supino-declinado",
+   "nome": "Supino declinado",
+   "grupo": "Peito",
+   "nomeEn": "Decline bench press",
+   "midia": {
+    "tipo": "par",
+    "arquivos": [
+     "midia/supino-declinado-1.png",
+     "midia/supino-declinado-2.png"
+    ],
+    "fonte": "Wikimedia Commons (desenho da Everkinetic)",
+    "autor": "Everkinetic",
+    "licenca": "CC BY-SA 3.0",
+    "origem": "https://commons.wikimedia.org/wiki/File:Decline_barbell_bench_press_1.svg",
+    "licencaUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+   }
+  },
+  {
+   "id": "supino-maquina",
+   "nome": "Supino na máquina",
+   "grupo": "Peito",
+   "nomeEn": "Machine chest press",
+   "midia": {
+    "tipo": "par",
+    "arquivos": [
+     "midia/supino-maquina-1.png",
+     "midia/supino-maquina-2.png"
+    ],
+    "fonte": "Wikimedia Commons (desenho da Everkinetic)",
+    "autor": "Everkinetic",
+    "licenca": "CC BY-SA 3.0",
+    "origem": "https://commons.wikimedia.org/wiki/File:Machine_bench_press_1.svg",
+    "licencaUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+   }
+  },
+  {
+   "id": "crucifixo-halteres",
+   "nome": "Crucifixo com halteres",
+   "grupo": "Peito",
+   "nomeEn": "Dumbbell fly",
+   "midia": {
+    "tipo": "par",
+    "arquivos": [
+     "midia/crucifixo-halteres-1.png",
+     "midia/crucifixo-halteres-2.png"
+    ],
+    "fonte": "Wikimedia Commons (desenho da Everkinetic)",
+    "autor": "Everkinetic",
+    "licenca": "CC BY-SA 3.0",
+    "origem": "https://commons.wikimedia.org/wiki/File:Dumbbell_flys_1.svg",
+    "licencaUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+   }
+  },
+  {
+   "id": "crucifixo-inclinado",
+   "nome": "Crucifixo inclinado",
+   "grupo": "Peito",
+   "nomeEn": "Incline dumbbell fly",
+   "midia": {
+    "tipo": "par",
+    "arquivos": [
+     "midia/crucifixo-inclinado-1.png",
+     "midia/crucifixo-inclinado-2.png"
+    ],
+    "fonte": "Wikimedia Commons (desenho da Everkinetic)",
+    "autor": "Everkinetic",
+    "licenca": "CC BY-SA 3.0",
+    "origem": "https://commons.wikimedia.org/wiki/File:Incline_dumbbell_flys_1.svg",
+    "licencaUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+   }
+  },
+  {
+   "id": "voador",
+   "nome": "Voador (peck deck)",
+   "grupo": "Peito",
+   "nomeEn": "Pec deck / machine fly",
+   "midia": {
+    "tipo": "quadros",
+    "arquivos": [
+     "midia/voador-q1.png",
+     "midia/voador-q2.png",
+     "midia/voador-q3.png",
+     "midia/voador-q4.png"
+    ],
+    "fonte": "Wikimedia Commons (desenho da Everkinetic)",
+    "autor": "Everkinetic",
+    "licenca": "CC BY-SA 3.0",
+    "origem": "https://commons.wikimedia.org/wiki/File:Butterfly_machine_1.svg",
+    "licencaUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "adaptacao": "Quadros 2 e 3 criados a partir dos desenhos originais, no mesmo traço, para mostrar o movimento."
+   }
+  },
+  {
+   "id": "crossover",
+   "nome": "Crossover na polia",
+   "grupo": "Peito",
+   "nomeEn": "Cable crossover",
+   "midia": {
+    "tipo": "quadros",
+    "arquivos": [
+     "midia/crossover-q1.png",
+     "midia/crossover-q2.png",
+     "midia/crossover-q3.png",
+     "midia/crossover-q4.png"
+    ],
+    "fonte": "Wikimedia Commons (desenho da Everkinetic)",
+    "autor": "Everkinetic",
+    "licenca": "CC BY-SA 3.0",
+    "origem": "https://commons.wikimedia.org/wiki/File:Cable_crossover_1.svg",
+    "licencaUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "adaptacao": "Quadros 2 e 3 criados a partir dos desenhos originais, no mesmo traço, para mostrar o movimento."
+   }
+  },
+  {
+   "id": "flexao",
+   "nome": "Flexão de braço",
+   "grupo": "Peito",
+   "nomeEn": "Push-up",
+   "semCarga": true,
+   "midia": {
+    "tipo": "quadros",
+    "arquivos": [
+     "midia/flexao-q1.png",
+     "midia/flexao-q2.png",
+     "midia/flexao-q3.png",
+     "midia/flexao-q4.png"
+    ],
+    "fonte": "Wikimedia Commons (desenho da Everkinetic)",
+    "autor": "Everkinetic",
+    "licenca": "CC BY-SA 3.0",
+    "origem": "https://commons.wikimedia.org/wiki/File:Push_ups_1.svg",
+    "licencaUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "adaptacao": "Quadros 2 e 3 criados a partir dos desenhos originais, no mesmo traço, para mostrar o movimento."
+   }
+  },
+  {
+   "id": "paralelas",
+   "nome": "Paralelas",
+   "grupo": "Peito",
+   "nomeEn": "Dips",
+   "semCarga": true,
+   "midia": {
+    "tipo": "par",
+    "arquivos": [
+     "midia/paralelas-1.png",
+     "midia/paralelas-2.png"
+    ],
+    "fonte": "Wikimedia Commons (desenho da Everkinetic)",
+    "autor": "Everkinetic",
+    "licenca": "CC BY-SA 3.0",
+    "origem": "https://commons.wikimedia.org/wiki/File:Chest_dips_1.svg",
+    "licencaUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+   }
+  },
+  {
+   "id": "puxada-alta",
+   "nome": "Puxada alta (frente)",
+   "grupo": "Costas",
+   "nomeEn": "Lat pulldown",
+   "midia": {
+    "tipo": "par",
+    "arquivos": [
+     "midia/puxada-alta-1.png",
+     "midia/puxada-alta-2.png"
+    ],
+    "fonte": "Wikimedia Commons (desenho da Everkinetic)",
+    "autor": "Everkinetic",
+    "licenca": "CC BY-SA 3.0",
+    "origem": "https://commons.wikimedia.org/wiki/File:Wide_grip_lat_pull_down_1.svg",
+    "licencaUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+   }
+  },
+  {
+   "id": "puxada-triangulo",
+   "nome": "Puxada com triângulo",
+   "grupo": "Costas",
+   "nomeEn": "Close-grip V-bar lat pulldown",
+   "midia": {
+    "tipo": "par",
+    "arquivos": [
+     "midia/puxada-triangulo-1.png",
+     "midia/puxada-triangulo-2.png"
+    ],
+    "fonte": "Wikimedia Commons (desenho da Everkinetic)",
+    "autor": "Everkinetic",
+    "licenca": "CC BY-SA 3.0",
+    "origem": "https://commons.wikimedia.org/wiki/File:V_bar_pull_down_1.svg",
+    "licencaUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+   }
+  },
+  {
+   "id": "barra-fixa",
+   "nome": "Barra fixa",
+   "grupo": "Costas",
+   "nomeEn": "Pull-up",
+   "semCarga": true,
+   "midia": {
+    "tipo": "par",
+    "arquivos": [
+     "midia/barra-fixa-1.png",
+     "midia/barra-fixa-2.png"
+    ],
+    "fonte": "Wikimedia Commons (desenho da Everkinetic)",
+    "autor": "Everkinetic",
+    "licenca": "CC BY-SA 3.0",
+    "origem": "https://commons.wikimedia.org/wiki/File:Pull_ups_1.svg",
+    "licencaUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+   }
+  },
+  {
+   "id": "graviton",
+   "nome": "Graviton (barra assistida)",
+   "grupo": "Costas",
+   "nomeEn": "Assisted pull-up machine",
+   "dica": "No graviton, o peso é o contrapeso: quanto menos peso, mais difícil.",
+   "midia": null
+  },
+  {
+   "id": "remada-baixa",
+   "nome": "Remada baixa (sentada na polia)",
+   "grupo": "Costas",
+   "nomeEn": "Seated cable row",
+   "midia": {
+    "tipo": "quadros",
+    "arquivos": [
+     "midia/remada-baixa-q1.png",
+     "midia/remada-baixa-q2.png",
+     "midia/remada-baixa-q3.png",
+     "midia/remada-baixa-q4.png"
+    ],
+    "fonte": "Wikimedia Commons (desenho da Everkinetic)",
+    "autor": "Everkinetic",
+    "licenca": "CC BY-SA 3.0",
+    "origem": "https://commons.wikimedia.org/wiki/File:Seated_cable_rows_1.svg",
+    "licencaUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "adaptacao": "Quadros 2 e 3 criados a partir dos desenhos originais, no mesmo traço, para mostrar o movimento."
+   }
+  },
+  {
+   "id": "remada-curvada",
+   "nome": "Remada curvada com barra",
+   "grupo": "Costas",
+   "nomeEn": "Bent-over barbell row",
+   "midia": {
+    "tipo": "par",
+    "arquivos": [
+     "midia/remada-curvada-1.png",
+     "midia/remada-curvada-2.png"
+    ],
+    "fonte": "Wikimedia Commons (desenho da Everkinetic)",
+    "autor": "Everkinetic",
+    "licenca": "CC BY-SA 3.0",
+    "origem": "https://commons.wikimedia.org/wiki/File:Reverse_grips_bent_over_barbell_rows_1.svg",
+    "licencaUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+   }
+  },
+  {
+   "id": "remada-unilateral",
+   "nome": "Remada unilateral com halter (serrote)",
+   "grupo": "Costas",
+   "nomeEn": "One-arm dumbbell row",
+   "midia": null
+  },
+  {
+   "id": "remada-cavalinho",
+   "nome": "Remada cavalinho (T-bar)",
+   "grupo": "Costas",
+   "nomeEn": "T-bar row",
+   "midia": {
+    "tipo": "par",
+    "arquivos": [
+     "midia/remada-cavalinho-1.png",
+     "midia/remada-cavalinho-2.png"
+    ],
+    "fonte": "Wikimedia Commons (desenho da Everkinetic)",
+    "autor": "Everkinetic",
+    "licenca": "CC BY-SA 3.0",
+    "origem": "https://commons.wikimedia.org/wiki/File:T_bar_rows_1.svg",
+    "licencaUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+   }
+  },
+  {
+   "id": "remada-maquina",
+   "nome": "Remada na máquina",
+   "grupo": "Costas",
+   "nomeEn": "Machine row",
+   "midia": null
+  },
+  {
+   "id": "pulldown-bracos-estendidos",
+   "nome": "Pulldown com braços estendidos",
+   "grupo": "Costas",
+   "nomeEn": "Straight-arm pulldown",
+   "midia": {
+    "tipo": "par",
+    "arquivos": [
+     "midia/pulldown-bracos-estendidos-1.png",
+     "midia/pulldown-bracos-estendidos-2.png"
+    ],
+    "fonte": "Wikimedia Commons (desenho da Everkinetic)",
+    "autor": "Everkinetic",
+    "licenca": "CC BY-SA 3.0",
+    "origem": "https://commons.wikimedia.org/wiki/File:Straight_arm_push_down_1.svg",
+    "licencaUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+   }
+  },
+  {
+   "id": "hiperextensao",
+   "nome": "Hiperextensão lombar (banco romano)",
+   "grupo": "Costas",
+   "nomeEn": "Back extension",
+   "midia": {
+    "tipo": "par",
+    "arquivos": [
+     "midia/hiperextensao-1.png",
+     "midia/hiperextensao-2.png"
+    ],
+    "fonte": "Wikimedia Commons (desenho da Everkinetic)",
+    "autor": "Everkinetic",
+    "licenca": "CC BY-SA 3.0",
+    "origem": "https://commons.wikimedia.org/wiki/File:Hyperextensions_1.svg",
+    "licencaUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+   }
+  },
+  {
+   "id": "desenvolvimento-halteres",
+   "nome": "Desenvolvimento com halteres",
+   "grupo": "Ombros",
+   "nomeEn": "Dumbbell shoulder press",
+   "midia": {
+    "tipo": "quadros",
+    "arquivos": [
+     "midia/desenvolvimento-halteres-q1.png",
+     "midia/desenvolvimento-halteres-q2.png",
+     "midia/desenvolvimento-halteres-q3.png",
+     "midia/desenvolvimento-halteres-q4.png"
+    ],
+    "fonte": "Wikimedia Commons (desenho da Everkinetic)",
+    "autor": "Everkinetic",
+    "licenca": "CC BY-SA 3.0",
+    "origem": "https://commons.wikimedia.org/wiki/File:Dumbbell_shoulder_press_1.svg",
+    "licencaUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "adaptacao": "Quadros 2 e 3 criados a partir dos desenhos originais, no mesmo traço, para mostrar o movimento."
+   }
+  },
+  {
+   "id": "desenvolvimento-barra",
+   "nome": "Desenvolvimento com barra (militar)",
+   "grupo": "Ombros",
+   "nomeEn": "Overhead barbell press",
+   "midia": {
+    "tipo": "quadros",
+    "arquivos": [
+     "midia/desenvolvimento-barra-q1.png",
+     "midia/desenvolvimento-barra-q2.png",
+     "midia/desenvolvimento-barra-q3.png",
+     "midia/desenvolvimento-barra-q4.png"
+    ],
+    "fonte": "Wikimedia Commons (desenho da Everkinetic)",
+    "autor": "Everkinetic",
+    "licenca": "CC BY-SA 3.0",
+    "origem": "https://commons.wikimedia.org/wiki/File:Seated_military_press_1.svg",
+    "licencaUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "adaptacao": "Quadros 2 e 3 criados a partir dos desenhos originais, no mesmo traço, para mostrar o movimento."
+   }
+  },
+  {
+   "id": "desenvolvimento-maquina",
+   "nome": "Desenvolvimento na máquina",
+   "grupo": "Ombros",
+   "nomeEn": "Machine shoulder press",
+   "midia": {
+    "tipo": "par",
+    "arquivos": [
+     "midia/desenvolvimento-maquina-1.png",
+     "midia/desenvolvimento-maquina-2.png"
+    ],
+    "fonte": "Wikimedia Commons (desenho da Everkinetic)",
+    "autor": "Everkinetic",
+    "licenca": "CC BY-SA 3.0",
+    "origem": "https://commons.wikimedia.org/wiki/File:Seated_shoulder_press_machine_1.svg",
+    "licencaUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+   }
+  },
+  {
+   "id": "elevacao-lateral",
+   "nome": "Elevação lateral",
+   "grupo": "Ombros",
+   "nomeEn": "Dumbbell lateral raise",
+   "midia": {
+    "tipo": "par",
+    "arquivos": [
+     "midia/elevacao-lateral-1.png",
+     "midia/elevacao-lateral-2.png"
+    ],
+    "fonte": "Wikimedia Commons (desenho da Everkinetic)",
+    "autor": "Everkinetic",
+    "licenca": "CC BY-SA 3.0",
+    "origem": "https://commons.wikimedia.org/wiki/File:Lateral_dumbbell_raises_1.svg",
+    "licencaUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+   }
+  },
+  {
+   "id": "elevacao-lateral-polia",
+   "nome": "Elevação lateral na polia",
+   "grupo": "Ombros",
+   "nomeEn": "Cable lateral raise",
+   "midia": null
+  },
+  {
+   "id": "elevacao-frontal",
+   "nome": "Elevação frontal",
+   "grupo": "Ombros",
+   "nomeEn": "Front raise",
+   "midia": {
+    "tipo": "quadros",
+    "arquivos": [
+     "midia/elevacao-frontal-q1.png",
+     "midia/elevacao-frontal-q2.png",
+     "midia/elevacao-frontal-q3.png",
+     "midia/elevacao-frontal-q4.png"
+    ],
+    "fonte": "Wikimedia Commons (desenho da Everkinetic)",
+    "autor": "Everkinetic",
+    "licenca": "CC BY-SA 3.0",
+    "origem": "https://commons.wikimedia.org/wiki/File:Front_dumbbell_raise_1.svg",
+    "licencaUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "adaptacao": "Quadros 2 e 3 criados a partir dos desenhos originais, no mesmo traço, para mostrar o movimento."
+   }
+  },
+  {
+   "id": "crucifixo-inverso",
+   "nome": "Crucifixo inverso (voador inverso)",
+   "grupo": "Ombros",
+   "nomeEn": "Reverse fly / rear delt machine",
+   "midia": {
+    "tipo": "par",
+    "arquivos": [
+     "midia/crucifixo-inverso-1.png",
+     "midia/crucifixo-inverso-2.png"
+    ],
+    "fonte": "Wikimedia Commons (desenho da Everkinetic)",
+    "autor": "Everkinetic",
+    "licenca": "CC BY-SA 3.0",
+    "origem": "https://commons.wikimedia.org/wiki/File:Bent_over_rear_deltoid_raise_with_head_on_bench_1.svg",
+    "licencaUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+   }
+  },
+  {
+   "id": "face-pull",
+   "nome": "Face pull",
+   "grupo": "Ombros",
+   "nomeEn": "Face pull",
+   "midia": null
+  },
+  {
+   "id": "encolhimento",
+   "nome": "Encolhimento",
+   "grupo": "Ombros",
+   "nomeEn": "Shrug",
+   "midia": {
+    "tipo": "quadros",
+    "arquivos": [
+     "midia/encolhimento-q1.png",
+     "midia/encolhimento-q2.png",
+     "midia/encolhimento-q3.png",
+     "midia/encolhimento-q4.png"
+    ],
+    "fonte": "Wikimedia Commons (desenho da Everkinetic)",
+    "autor": "Everkinetic",
+    "licenca": "CC BY-SA 3.0",
+    "origem": "https://commons.wikimedia.org/wiki/File:Barbell_shrugs_1.svg",
+    "licencaUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "adaptacao": "Quadros 2 e 3 criados a partir dos desenhos originais, no mesmo traço, para mostrar o movimento."
+   }
+  },
+  {
+   "id": "remada-alta",
+   "nome": "Remada alta",
+   "grupo": "Ombros",
+   "nomeEn": "Upright row",
+   "midia": {
+    "tipo": "quadros",
+    "arquivos": [
+     "midia/remada-alta-q1.png",
+     "midia/remada-alta-q2.png",
+     "midia/remada-alta-q3.png",
+     "midia/remada-alta-q4.png"
+    ],
+    "fonte": "Wikimedia Commons (desenho da Everkinetic)",
+    "autor": "Everkinetic",
+    "licenca": "CC BY-SA 3.0",
+    "origem": "https://commons.wikimedia.org/wiki/File:Upright_barbell_rows_1.svg",
+    "licencaUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "adaptacao": "Quadros 2 e 3 criados a partir dos desenhos originais, no mesmo traço, para mostrar o movimento."
+   }
+  },
+  {
+   "id": "rosca-direta",
+   "nome": "Rosca direta com barra",
+   "grupo": "Bíceps",
+   "nomeEn": "Barbell curl",
+   "midia": {
+    "tipo": "quadros",
+    "arquivos": [
+     "midia/rosca-direta-q1.png",
+     "midia/rosca-direta-q2.png",
+     "midia/rosca-direta-q3.png",
+     "midia/rosca-direta-q4.png"
+    ],
+    "fonte": "Wikimedia Commons (desenho da Everkinetic)",
+    "autor": "Everkinetic",
+    "licenca": "CC BY-SA 3.0",
+    "origem": "https://commons.wikimedia.org/wiki/File:Bicep_curls_with_barbell_1.svg",
+    "licencaUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "adaptacao": "Quadros 2 e 3 criados a partir dos desenhos originais, no mesmo traço, para mostrar o movimento."
+   }
+  },
+  {
+   "id": "rosca-alternada",
+   "nome": "Rosca alternada com halteres",
+   "grupo": "Bíceps",
+   "nomeEn": "Alternating dumbbell curl",
+   "midia": {
+    "tipo": "par",
+    "arquivos": [
+     "midia/rosca-alternada-1.png",
+     "midia/rosca-alternada-2.png"
+    ],
+    "fonte": "Wikimedia Commons (desenho da Everkinetic)",
+    "autor": "Everkinetic",
+    "licenca": "CC BY-SA 3.0",
+    "origem": "https://commons.wikimedia.org/wiki/File:Alternating_bicep_curl_with_dumbbell_1.svg",
+    "licencaUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+   }
+  },
+  {
+   "id": "rosca-martelo",
+   "nome": "Rosca martelo",
+   "grupo": "Bíceps",
+   "nomeEn": "Hammer curl",
+   "midia": {
+    "tipo": "par",
+    "arquivos": [
+     "midia/rosca-martelo-1.png",
+     "midia/rosca-martelo-2.png"
+    ],
+    "fonte": "Wikimedia Commons (desenho da Everkinetic)",
+    "autor": "Everkinetic",
+    "licenca": "CC BY-SA 3.0",
+    "origem": "https://commons.wikimedia.org/wiki/File:Bicep_hammer_curl_with_dumbbell_1.svg",
+    "licencaUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+   }
+  },
+  {
+   "id": "rosca-scott",
+   "nome": "Rosca Scott",
+   "grupo": "Bíceps",
+   "nomeEn": "Preacher curl",
+   "midia": {
+    "tipo": "par",
+    "arquivos": [
+     "midia/rosca-scott-1.png",
+     "midia/rosca-scott-2.png"
+    ],
+    "fonte": "Wikimedia Commons (desenho da Everkinetic)",
+    "autor": "Everkinetic",
+    "licenca": "CC BY-SA 3.0",
+    "origem": "https://commons.wikimedia.org/wiki/File:Preacher_curl_with_barbell_1.svg",
+    "licencaUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+   }
+  },
+  {
+   "id": "rosca-concentrada",
+   "nome": "Rosca concentrada",
+   "grupo": "Bíceps",
+   "nomeEn": "Concentration curl",
+   "midia": {
+    "tipo": "quadros",
+    "arquivos": [
+     "midia/rosca-concentrada-q1.png",
+     "midia/rosca-concentrada-q2.png",
+     "midia/rosca-concentrada-q3.png",
+     "midia/rosca-concentrada-q4.png"
+    ],
+    "fonte": "Wikimedia Commons (desenho da Everkinetic)",
+    "autor": "Everkinetic",
+    "licenca": "CC BY-SA 3.0",
+    "origem": "https://commons.wikimedia.org/wiki/File:Concentration_curls_with_dumbbell_1.svg",
+    "licencaUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "adaptacao": "Quadros 2 e 3 criados a partir dos desenhos originais, no mesmo traço, para mostrar o movimento."
+   }
+  },
+  {
+   "id": "rosca-polia",
+   "nome": "Rosca na polia",
+   "grupo": "Bíceps",
+   "nomeEn": "Cable curl",
+   "midia": {
+    "tipo": "par",
+    "arquivos": [
+     "midia/rosca-polia-1.png",
+     "midia/rosca-polia-2.png"
+    ],
+    "fonte": "Wikimedia Commons (desenho da Everkinetic)",
+    "autor": "Everkinetic",
+    "licenca": "CC BY-SA 3.0",
+    "origem": "https://commons.wikimedia.org/wiki/File:Standing_biceps_curl_with_cable_1.svg",
+    "licencaUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+   }
+  },
+  {
+   "id": "triceps-pulley",
+   "nome": "Tríceps pulley (barra)",
+   "grupo": "Tríceps",
+   "nomeEn": "Triceps pushdown",
+   "midia": {
+    "tipo": "quadros",
+    "arquivos": [
+     "midia/triceps-pulley-q1.png",
+     "midia/triceps-pulley-q2.png",
+     "midia/triceps-pulley-q3.png",
+     "midia/triceps-pulley-q4.png"
+    ],
+    "fonte": "Wikimedia Commons (desenho da Everkinetic)",
+    "autor": "Everkinetic",
+    "licenca": "CC BY-SA 3.0",
+    "origem": "https://commons.wikimedia.org/wiki/File:Triceps_pushdown_with_cable_1.svg",
+    "licencaUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "adaptacao": "Quadros 2 e 3 criados a partir dos desenhos originais, no mesmo traço, para mostrar o movimento."
+   }
+  },
+  {
+   "id": "triceps-corda",
+   "nome": "Tríceps corda",
+   "grupo": "Tríceps",
+   "nomeEn": "Rope triceps pushdown",
+   "midia": {
+    "tipo": "quadros",
+    "arquivos": [
+     "midia/triceps-corda-q1.png",
+     "midia/triceps-corda-q2.png",
+     "midia/triceps-corda-q3.png",
+     "midia/triceps-corda-q4.png"
+    ],
+    "fonte": "Wikimedia Commons (desenho da Everkinetic)",
+    "autor": "Everkinetic",
+    "licenca": "CC BY-SA 3.0",
+    "origem": "https://commons.wikimedia.org/wiki/File:Triceps_pushdown_with_rope_and_cable_1.svg",
+    "licencaUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "adaptacao": "Quadros 2 e 3 criados a partir dos desenhos originais, no mesmo traço, para mostrar o movimento."
+   }
+  },
+  {
+   "id": "triceps-testa",
+   "nome": "Tríceps testa",
+   "grupo": "Tríceps",
+   "nomeEn": "Lying triceps extension (skull crusher)",
+   "midia": {
+    "tipo": "par",
+    "arquivos": [
+     "midia/triceps-testa-1.png",
+     "midia/triceps-testa-2.png"
+    ],
+    "fonte": "Wikimedia Commons (desenho da Everkinetic)",
+    "autor": "Everkinetic",
+    "licenca": "CC BY-SA 3.0",
+    "origem": "https://commons.wikimedia.org/wiki/File:Lying_triceps_press_with_barbell_1.svg",
+    "licencaUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+   }
+  },
+  {
+   "id": "triceps-frances",
+   "nome": "Tríceps francês",
+   "grupo": "Tríceps",
+   "nomeEn": "Overhead triceps extension",
+   "midia": {
+    "tipo": "quadros",
+    "arquivos": [
+     "midia/triceps-frances-q1.png",
+     "midia/triceps-frances-q2.png",
+     "midia/triceps-frances-q3.png",
+     "midia/triceps-frances-q4.png"
+    ],
+    "fonte": "Wikimedia Commons (desenho da Everkinetic)",
+    "autor": "Everkinetic",
+    "licenca": "CC BY-SA 3.0",
+    "origem": "https://commons.wikimedia.org/wiki/File:Standing_overhead_triceps_extension_with_barbell_1.svg",
+    "licencaUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "adaptacao": "Quadros 2 e 3 criados a partir dos desenhos originais, no mesmo traço, para mostrar o movimento."
+   }
+  },
+  {
+   "id": "triceps-coice",
+   "nome": "Tríceps coice",
+   "grupo": "Tríceps",
+   "nomeEn": "Triceps kickback",
+   "midia": {
+    "tipo": "quadros",
+    "arquivos": [
+     "midia/triceps-coice-q1.png",
+     "midia/triceps-coice-q2.png",
+     "midia/triceps-coice-q3.png",
+     "midia/triceps-coice-q4.png"
+    ],
+    "fonte": "Wikimedia Commons (desenho da Everkinetic)",
+    "autor": "Everkinetic",
+    "licenca": "CC BY-SA 3.0",
+    "origem": "https://commons.wikimedia.org/wiki/File:Triceps_kickback_with_dumbbell_1.svg",
+    "licencaUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "adaptacao": "Quadros 2 e 3 criados a partir dos desenhos originais, no mesmo traço, para mostrar o movimento."
+   }
+  },
+  {
+   "id": "mergulho-banco",
+   "nome": "Mergulho no banco",
+   "grupo": "Tríceps",
+   "nomeEn": "Bench dips",
+   "semCarga": true,
+   "midia": {
+    "tipo": "quadros",
+    "arquivos": [
+     "midia/mergulho-banco-q1.png",
+     "midia/mergulho-banco-q2.png",
+     "midia/mergulho-banco-q3.png",
+     "midia/mergulho-banco-q4.png"
+    ],
+    "fonte": "Wikimedia Commons (desenho da Everkinetic)",
+    "autor": "Everkinetic",
+    "licenca": "CC BY-SA 3.0",
+    "origem": "https://commons.wikimedia.org/wiki/File:Bench_dips_1.svg",
+    "licencaUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "adaptacao": "Quadros 2 e 3 criados a partir dos desenhos originais, no mesmo traço, para mostrar o movimento."
+   }
+  },
+  {
+   "id": "supino-fechado",
+   "nome": "Supino fechado",
+   "grupo": "Tríceps",
+   "nomeEn": "Close-grip bench press",
+   "midia": {
+    "tipo": "quadros",
+    "arquivos": [
+     "midia/supino-fechado-q1.png",
+     "midia/supino-fechado-q2.png",
+     "midia/supino-fechado-q3.png",
+     "midia/supino-fechado-q4.png"
+    ],
+    "fonte": "Wikimedia Commons (desenho da Everkinetic)",
+    "autor": "Everkinetic",
+    "licenca": "CC BY-SA 3.0",
+    "origem": "https://commons.wikimedia.org/wiki/File:Close_grip_barbell_bench_press_1.svg",
+    "licencaUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "adaptacao": "Quadros 2 e 3 criados a partir dos desenhos originais, no mesmo traço, para mostrar o movimento."
+   }
+  },
+  {
+   "id": "agachamento-livre",
+   "nome": "Agachamento livre com barra",
+   "grupo": "Quadríceps",
+   "nomeEn": "Barbell back squat",
+   "midia": {
+    "tipo": "quadros",
+    "arquivos": [
+     "midia/agachamento-livre-q1.png",
+     "midia/agachamento-livre-q2.png",
+     "midia/agachamento-livre-q3.png",
+     "midia/agachamento-livre-q4.png"
+    ],
+    "fonte": "Everkinetic (GitHub)",
+    "autor": "Greg Priday / Everkinetic (everkinetic.com)",
+    "licenca": "CC BY-SA 4.0",
+    "origem": "https://github.com/everkinetic/data/blob/master/dist/md/barbell-squat.md",
+    "licencaUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "adaptacao": "Quadros 2 e 3 criados a partir dos desenhos originais, no mesmo traço, para mostrar o movimento."
+   }
+  },
+  {
+   "id": "agachamento-smith",
+   "nome": "Agachamento no Smith",
+   "grupo": "Quadríceps",
+   "nomeEn": "Smith machine squat",
+   "midia": {
+    "tipo": "quadros",
+    "arquivos": [
+     "midia/agachamento-smith-q1.png",
+     "midia/agachamento-smith-q2.png",
+     "midia/agachamento-smith-q3.png",
+     "midia/agachamento-smith-q4.png"
+    ],
+    "fonte": "Wikimedia Commons (desenho da Everkinetic)",
+    "autor": "Everkinetic",
+    "licenca": "CC BY-SA 3.0",
+    "origem": "https://commons.wikimedia.org/wiki/File:Smith_machine_squats_1.svg",
+    "licencaUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "adaptacao": "Quadros 2 e 3 criados a partir dos desenhos originais, no mesmo traço, para mostrar o movimento."
+   }
+  },
+  {
+   "id": "agachamento-hack",
+   "nome": "Agachamento hack (máquina)",
+   "grupo": "Quadríceps",
+   "nomeEn": "Hack squat machine",
+   "midia": {
+    "tipo": "par",
+    "arquivos": [
+     "midia/agachamento-hack-1.png",
+     "midia/agachamento-hack-2.png"
+    ],
+    "fonte": "Everkinetic (GitHub)",
+    "autor": "Greg Priday / Everkinetic (everkinetic.com)",
+    "licenca": "CC BY-SA 4.0",
+    "origem": "https://github.com/everkinetic/data/blob/master/dist/md/hack-squat-machine.md",
+    "licencaUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+   }
+  },
+  {
+   "id": "agachamento-bulgaro",
+   "nome": "Agachamento búlgaro",
+   "grupo": "Quadríceps",
+   "nomeEn": "Bulgarian split squat",
+   "midia": {
+    "tipo": "quadros",
+    "arquivos": [
+     "midia/agachamento-bulgaro-q1.png",
+     "midia/agachamento-bulgaro-q2.png",
+     "midia/agachamento-bulgaro-q3.png",
+     "midia/agachamento-bulgaro-q4.png"
+    ],
+    "fonte": "Everkinetic (GitHub)",
+    "autor": "Everkinetic (everkinetic.com)",
+    "licenca": "CC BY-SA 4.0",
+    "origem": "https://github.com/everkinetic/data/blob/master/dist/md/one-leg-squat-with-barbell.md",
+    "licencaUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "adaptacao": "Quadros 2 e 3 criados a partir dos desenhos originais, no mesmo traço, para mostrar o movimento."
+   }
+  },
+  {
+   "id": "agachamento-taca",
+   "nome": "Agachamento taça",
+   "grupo": "Quadríceps",
+   "nomeEn": "Goblet squat",
+   "midia": null
+  },
+  {
+   "id": "leg-press-45",
+   "nome": "Leg press 45°",
+   "grupo": "Quadríceps",
+   "nomeEn": "45-degree leg press",
+   "midia": {
+    "tipo": "quadros",
+    "arquivos": [
+     "midia/leg-press-45-q1.png",
+     "midia/leg-press-45-q2.png",
+     "midia/leg-press-45-q3.png",
+     "midia/leg-press-45-q4.png"
+    ],
+    "fonte": "Everkinetic (GitHub)",
+    "autor": "Greg Priday / Everkinetic (everkinetic.com)",
+    "licenca": "CC BY-SA 4.0",
+    "origem": "https://github.com/everkinetic/data/blob/master/dist/md/leg-press.md",
+    "licencaUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "adaptacao": "Quadros 2 e 3 criados a partir dos desenhos originais, no mesmo traço, para mostrar o movimento."
+   }
+  },
+  {
+   "id": "leg-press-horizontal",
+   "nome": "Leg press horizontal",
+   "grupo": "Quadríceps",
+   "nomeEn": "Seated horizontal leg press",
+   "midia": null
+  },
+  {
+   "id": "cadeira-extensora",
+   "nome": "Cadeira extensora",
+   "grupo": "Quadríceps",
+   "nomeEn": "Leg extension machine",
+   "midia": {
+    "tipo": "quadros",
+    "arquivos": [
+     "midia/cadeira-extensora-q1.png",
+     "midia/cadeira-extensora-q2.png",
+     "midia/cadeira-extensora-q3.png",
+     "midia/cadeira-extensora-q4.png"
+    ],
+    "fonte": "Wikimedia Commons (desenho da Everkinetic)",
+    "autor": "Everkinetic",
+    "licenca": "CC BY-SA 3.0",
+    "origem": "https://commons.wikimedia.org/wiki/File:Leg_extensions_1.svg",
+    "licencaUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "adaptacao": "Quadros 2 e 3 criados a partir dos desenhos originais, no mesmo traço, para mostrar o movimento."
+   }
+  },
+  {
+   "id": "afundo-halteres",
+   "nome": "Afundo com halteres",
+   "grupo": "Quadríceps",
+   "nomeEn": "Dumbbell lunge",
+   "midia": {
+    "tipo": "quadros",
+    "arquivos": [
+     "midia/afundo-halteres-q1.png",
+     "midia/afundo-halteres-q2.png",
+     "midia/afundo-halteres-q3.png",
+     "midia/afundo-halteres-q4.png"
+    ],
+    "fonte": "Everkinetic (GitHub)",
+    "autor": "Everkinetic (everkinetic.com)",
+    "licenca": "CC BY-SA 4.0",
+    "origem": "https://github.com/everkinetic/data/blob/master/dist/md/dumbbell-lunges.md",
+    "licencaUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "adaptacao": "Quadros 2 e 3 criados a partir dos desenhos originais, no mesmo traço, para mostrar o movimento."
+   }
+  },
+  {
+   "id": "passada",
+   "nome": "Passada (caminhando)",
+   "grupo": "Quadríceps",
+   "nomeEn": "Walking lunge",
+   "midia": {
+    "tipo": "quadros",
+    "arquivos": [
+     "midia/passada-q1.png",
+     "midia/passada-q2.png",
+     "midia/passada-q3.png",
+     "midia/passada-q4.png"
+    ],
+    "fonte": "Wikimedia Commons (desenho da Everkinetic)",
+    "autor": "Everkinetic",
+    "licenca": "CC BY-SA 3.0",
+    "origem": "https://commons.wikimedia.org/wiki/File:Walking_lunges_1.svg",
+    "licencaUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "adaptacao": "Quadros 2 e 3 criados a partir dos desenhos originais, no mesmo traço, para mostrar o movimento."
+   }
+  },
+  {
+   "id": "subida-banco",
+   "nome": "Subida no banco",
+   "grupo": "Quadríceps",
+   "nomeEn": "Step-up",
+   "midia": {
+    "tipo": "par",
+    "arquivos": [
+     "midia/subida-banco-1.png",
+     "midia/subida-banco-2.png"
+    ],
+    "fonte": "Wikimedia Commons (desenho da Everkinetic)",
+    "autor": "Everkinetic",
+    "licenca": "CC BY-SA 3.0",
+    "origem": "https://commons.wikimedia.org/wiki/File:Step_ups_with_dumbbells_1.svg",
+    "licencaUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+   }
+  },
+  {
+   "id": "mesa-flexora",
+   "nome": "Mesa flexora",
+   "grupo": "Posterior",
+   "nomeEn": "Lying leg curl machine",
+   "midia": {
+    "tipo": "quadros",
+    "arquivos": [
+     "midia/mesa-flexora-q1.png",
+     "midia/mesa-flexora-q2.png",
+     "midia/mesa-flexora-q3.png",
+     "midia/mesa-flexora-q4.png"
+    ],
+    "fonte": "Wikimedia Commons (desenho da Everkinetic)",
+    "autor": "Everkinetic",
+    "licenca": "CC BY-SA 3.0",
+    "origem": "https://commons.wikimedia.org/wiki/File:Lying_leg_curl_machine_1.svg",
+    "licencaUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "adaptacao": "Quadros 2 e 3 criados a partir dos desenhos originais, no mesmo traço, para mostrar o movimento."
+   }
+  },
+  {
+   "id": "cadeira-flexora",
+   "nome": "Cadeira flexora",
+   "grupo": "Posterior",
+   "nomeEn": "Seated leg curl machine",
+   "midia": {
+    "tipo": "quadros",
+    "arquivos": [
+     "midia/cadeira-flexora-q1.png",
+     "midia/cadeira-flexora-q2.png",
+     "midia/cadeira-flexora-q3.png",
+     "midia/cadeira-flexora-q4.png"
+    ],
+    "fonte": "Wikimedia Commons (desenho da Everkinetic)",
+    "autor": "Everkinetic",
+    "licenca": "CC BY-SA 3.0",
+    "origem": "https://commons.wikimedia.org/wiki/File:Seated_leg_curl_1.svg",
+    "licencaUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "adaptacao": "Quadros 2 e 3 criados a partir dos desenhos originais, no mesmo traço, para mostrar o movimento."
+   }
+  },
+  {
+   "id": "stiff",
+   "nome": "Stiff",
+   "grupo": "Posterior",
+   "nomeEn": "Stiff-legged / Romanian deadlift",
+   "midia": {
+    "tipo": "quadros",
+    "arquivos": [
+     "midia/stiff-q1.png",
+     "midia/stiff-q2.png",
+     "midia/stiff-q3.png",
+     "midia/stiff-q4.png"
+    ],
+    "fonte": "Wikimedia Commons (desenho da Everkinetic)",
+    "autor": "Everkinetic",
+    "licenca": "CC BY-SA 3.0",
+    "origem": "https://commons.wikimedia.org/wiki/File:Romanian_dead_lift_1.svg",
+    "licencaUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "adaptacao": "Quadros 2 e 3 criados a partir dos desenhos originais, no mesmo traço, para mostrar o movimento."
+   }
+  },
+  {
+   "id": "levantamento-terra",
+   "nome": "Levantamento terra",
+   "grupo": "Posterior",
+   "nomeEn": "Deadlift",
+   "midia": {
+    "tipo": "quadros",
+    "arquivos": [
+     "midia/levantamento-terra-q1.png",
+     "midia/levantamento-terra-q2.png",
+     "midia/levantamento-terra-q3.png",
+     "midia/levantamento-terra-q4.png"
+    ],
+    "fonte": "Wikimedia Commons (desenho da Everkinetic)",
+    "autor": "Everkinetic",
+    "licenca": "CC BY-SA 3.0",
+    "origem": "https://commons.wikimedia.org/wiki/File:Barbell_dead_lifts_1.svg",
+    "licencaUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "adaptacao": "Quadros 2 e 3 criados a partir dos desenhos originais, no mesmo traço, para mostrar o movimento."
+   }
+  },
+  {
+   "id": "bom-dia",
+   "nome": "Bom dia",
+   "grupo": "Posterior",
+   "nomeEn": "Good morning",
+   "midia": {
+    "tipo": "quadros",
+    "arquivos": [
+     "midia/bom-dia-q1.png",
+     "midia/bom-dia-q2.png",
+     "midia/bom-dia-q3.png",
+     "midia/bom-dia-q4.png"
+    ],
+    "fonte": "Wikimedia Commons (desenho da Everkinetic)",
+    "autor": "Everkinetic",
+    "licenca": "CC BY-SA 3.0",
+    "origem": "https://commons.wikimedia.org/wiki/File:Barbell_good_mornings_1.svg",
+    "licencaUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "adaptacao": "Quadros 2 e 3 criados a partir dos desenhos originais, no mesmo traço, para mostrar o movimento."
+   }
+  },
+  {
+   "id": "agachamento-sumo",
+   "nome": "Agachamento sumô com halter",
+   "grupo": "Glúteos",
+   "nomeEn": "Dumbbell sumo squat",
+   "midia": {
+    "tipo": "quadros",
+    "arquivos": [
+     "midia/agachamento-sumo-q1.png",
+     "midia/agachamento-sumo-q2.png",
+     "midia/agachamento-sumo-q3.png",
+     "midia/agachamento-sumo-q4.png"
+    ],
+    "fonte": "Wikimedia Commons (desenho da Everkinetic)",
+    "autor": "Everkinetic",
+    "licenca": "CC BY-SA 3.0",
+    "origem": "https://commons.wikimedia.org/wiki/File:Pile_squat_with_dumbbell_1.svg",
+    "licencaUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "adaptacao": "Quadros 2 e 3 criados a partir dos desenhos originais, no mesmo traço, para mostrar o movimento."
+   }
+  },
+  {
+   "id": "elevacao-pelvica",
+   "nome": "Elevação pélvica",
+   "grupo": "Glúteos",
+   "nomeEn": "Hip thrust",
+   "midia": null
+  },
+  {
+   "id": "ponte-gluteo",
+   "nome": "Ponte de glúteo",
+   "grupo": "Glúteos",
+   "nomeEn": "Glute bridge",
+   "semCarga": true,
+   "midia": null
+  },
+  {
+   "id": "gluteo-polia",
+   "nome": "Glúteo na polia (coice)",
+   "grupo": "Glúteos",
+   "nomeEn": "Cable glute kickback",
+   "midia": {
+    "tipo": "quadros",
+    "arquivos": [
+     "midia/gluteo-polia-q1.png",
+     "midia/gluteo-polia-q2.png",
+     "midia/gluteo-polia-q3.png",
+     "midia/gluteo-polia-q4.png"
+    ],
+    "fonte": "Wikimedia Commons (desenho da Everkinetic)",
+    "autor": "Everkinetic",
+    "licenca": "CC BY-SA 3.0",
+    "origem": "https://commons.wikimedia.org/wiki/File:One_legged_cable_kickback_1.svg",
+    "licencaUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "adaptacao": "Quadros 2 e 3 criados a partir dos desenhos originais, no mesmo traço, para mostrar o movimento."
+   }
+  },
+  {
+   "id": "gluteo-maquina",
+   "nome": "Glúteo na máquina ou 4 apoios",
+   "grupo": "Glúteos",
+   "nomeEn": "Glute kickback machine / donkey kick",
+   "midia": null
+  },
+  {
+   "id": "cadeira-abdutora",
+   "nome": "Cadeira abdutora",
+   "grupo": "Glúteos",
+   "nomeEn": "Hip abduction machine",
+   "midia": {
+    "tipo": "quadros",
+    "arquivos": [
+     "midia/cadeira-abdutora-q1.png",
+     "midia/cadeira-abdutora-q2.png",
+     "midia/cadeira-abdutora-q3.png",
+     "midia/cadeira-abdutora-q4.png"
+    ],
+    "fonte": "Everkinetic (GitHub)",
+    "autor": "Greg Priday / Everkinetic (everkinetic.com)",
+    "licenca": "CC BY-SA 4.0",
+    "origem": "https://github.com/everkinetic/data/blob/master/dist/md/thigh-abductor.md",
+    "licencaUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "adaptacao": "Quadros 2 e 3 criados a partir dos desenhos originais, no mesmo traço, para mostrar o movimento."
+   }
+  },
+  {
+   "id": "cadeira-adutora",
+   "nome": "Cadeira adutora",
+   "grupo": "Adutores",
+   "nomeEn": "Hip adduction machine",
+   "midia": {
+    "tipo": "par",
+    "arquivos": [
+     "midia/cadeira-adutora-1.png",
+     "midia/cadeira-adutora-2.png"
+    ],
+    "fonte": "Everkinetic (GitHub)",
+    "autor": "Greg Priday / Everkinetic (everkinetic.com)",
+    "licenca": "CC BY-SA 4.0",
+    "origem": "https://github.com/everkinetic/data/blob/master/dist/md/thigh-adductor.md",
+    "licencaUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+   }
+  },
+  {
+   "id": "panturrilha-em-pe",
+   "nome": "Panturrilha em pé",
+   "grupo": "Panturrilha",
+   "nomeEn": "Standing calf raise",
+   "midia": {
+    "tipo": "quadros",
+    "arquivos": [
+     "midia/panturrilha-em-pe-q1.png",
+     "midia/panturrilha-em-pe-q2.png",
+     "midia/panturrilha-em-pe-q3.png",
+     "midia/panturrilha-em-pe-q4.png"
+    ],
+    "fonte": "Wikimedia Commons (desenho da Everkinetic)",
+    "autor": "Everkinetic",
+    "licenca": "CC BY-SA 3.0",
+    "origem": "https://commons.wikimedia.org/wiki/File:Standing_calf_raises_using_machine_1.svg",
+    "licencaUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "adaptacao": "Quadros 2 e 3 criados a partir dos desenhos originais, no mesmo traço, para mostrar o movimento."
+   }
+  },
+  {
+   "id": "panturrilha-sentado",
+   "nome": "Panturrilha sentado",
+   "grupo": "Panturrilha",
+   "nomeEn": "Seated calf raise",
+   "midia": {
+    "tipo": "quadros",
+    "arquivos": [
+     "midia/panturrilha-sentado-q1.png",
+     "midia/panturrilha-sentado-q2.png",
+     "midia/panturrilha-sentado-q3.png",
+     "midia/panturrilha-sentado-q4.png"
+    ],
+    "fonte": "Wikimedia Commons (desenho da Everkinetic)",
+    "autor": "Everkinetic",
+    "licenca": "CC BY-SA 3.0",
+    "origem": "https://commons.wikimedia.org/wiki/File:Seated_calf_raise_using_machine_1.svg",
+    "licencaUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "adaptacao": "Quadros 2 e 3 criados a partir dos desenhos originais, no mesmo traço, para mostrar o movimento."
+   }
+  },
+  {
+   "id": "panturrilha-leg-press",
+   "nome": "Panturrilha no leg press",
+   "grupo": "Panturrilha",
+   "nomeEn": "Leg press calf raise",
+   "midia": {
+    "tipo": "quadros",
+    "arquivos": [
+     "midia/panturrilha-leg-press-q1.png",
+     "midia/panturrilha-leg-press-q2.png",
+     "midia/panturrilha-leg-press-q3.png",
+     "midia/panturrilha-leg-press-q4.png"
+    ],
+    "fonte": "Wikimedia Commons (desenho da Everkinetic)",
+    "autor": "Everkinetic",
+    "licenca": "CC BY-SA 3.0",
+    "origem": "https://commons.wikimedia.org/wiki/File:Calves_press_on_leg_machine_1.svg",
+    "licencaUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "adaptacao": "Quadros 2 e 3 criados a partir dos desenhos originais, no mesmo traço, para mostrar o movimento."
+   }
+  },
+  {
+   "id": "abdominal-supra",
+   "nome": "Abdominal supra",
+   "grupo": "Abdômen",
+   "nomeEn": "Crunch",
+   "semCarga": true,
+   "midia": {
+    "tipo": "quadros",
+    "arquivos": [
+     "midia/abdominal-supra-q1.png",
+     "midia/abdominal-supra-q2.png",
+     "midia/abdominal-supra-q3.png",
+     "midia/abdominal-supra-q4.png"
+    ],
+    "fonte": "Wikimedia Commons (desenho da Everkinetic)",
+    "autor": "Everkinetic",
+    "licenca": "CC BY-SA 3.0",
+    "origem": "https://commons.wikimedia.org/wiki/File:Crunches_1.svg",
+    "licencaUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "adaptacao": "Quadros 2 e 3 criados a partir dos desenhos originais, no mesmo traço, para mostrar o movimento."
+   }
+  },
+  {
+   "id": "abdominal-infra",
+   "nome": "Abdominal infra (elevação de pernas deitado)",
+   "grupo": "Abdômen",
+   "nomeEn": "Lying leg raise",
+   "semCarga": true,
+   "midia": {
+    "tipo": "quadros",
+    "arquivos": [
+     "midia/abdominal-infra-q1.png",
+     "midia/abdominal-infra-q2.png",
+     "midia/abdominal-infra-q3.png",
+     "midia/abdominal-infra-q4.png"
+    ],
+    "fonte": "Wikimedia Commons (desenho da Everkinetic)",
+    "autor": "Everkinetic",
+    "licenca": "CC BY-SA 3.0",
+    "origem": "https://commons.wikimedia.org/wiki/File:Flat_bench_leg_raises_1.svg",
+    "licencaUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "adaptacao": "Quadros 2 e 3 criados a partir dos desenhos originais, no mesmo traço, para mostrar o movimento."
+   }
+  },
+  {
+   "id": "elevacao-pernas-barra",
+   "nome": "Elevação de pernas na barra",
+   "grupo": "Abdômen",
+   "nomeEn": "Hanging leg raise",
+   "semCarga": true,
+   "midia": null
+  },
+  {
+   "id": "prancha",
+   "nome": "Prancha",
+   "grupo": "Abdômen",
+   "nomeEn": "Plank",
+   "semCarga": true,
+   "medida": "segundos",
+   "midia": null
+  },
+  {
+   "id": "prancha-lateral",
+   "nome": "Prancha lateral",
+   "grupo": "Abdômen",
+   "nomeEn": "Side plank",
+   "semCarga": true,
+   "medida": "segundos",
+   "midia": {
+    "tipo": "quadros",
+    "arquivos": [
+     "midia/prancha-lateral-q1.png",
+     "midia/prancha-lateral-q2.png",
+     "midia/prancha-lateral-q3.png",
+     "midia/prancha-lateral-q4.png"
+    ],
+    "fonte": "Wikimedia Commons (desenho da Everkinetic)",
+    "autor": "Everkinetic",
+    "licenca": "CC BY-SA 3.0",
+    "origem": "https://commons.wikimedia.org/wiki/File:Side_plank_1.svg",
+    "licencaUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "adaptacao": "Quadros 2 e 3 criados a partir dos desenhos originais, no mesmo traço, para mostrar o movimento."
+   }
+  },
+  {
+   "id": "abdominal-polia",
+   "nome": "Abdominal na polia",
+   "grupo": "Abdômen",
+   "nomeEn": "Cable crunch",
+   "midia": {
+    "tipo": "quadros",
+    "arquivos": [
+     "midia/abdominal-polia-q1.png",
+     "midia/abdominal-polia-q2.png",
+     "midia/abdominal-polia-q3.png",
+     "midia/abdominal-polia-q4.png"
+    ],
+    "fonte": "Wikimedia Commons (desenho da Everkinetic)",
+    "autor": "Everkinetic",
+    "licenca": "CC BY-SA 3.0",
+    "origem": "https://commons.wikimedia.org/wiki/File:Seated_ab_crunch_with_cable_1.svg",
+    "licencaUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "adaptacao": "Quadros 2 e 3 criados a partir dos desenhos originais, no mesmo traço, para mostrar o movimento."
+   }
+  },
+  {
+   "id": "abdominal-bicicleta",
+   "nome": "Abdominal bicicleta",
+   "grupo": "Abdômen",
+   "nomeEn": "Bicycle crunch",
+   "semCarga": true,
+   "midia": {
+    "tipo": "par",
+    "arquivos": [
+     "midia/abdominal-bicicleta-1.png",
+     "midia/abdominal-bicicleta-2.png"
+    ],
+    "fonte": "Wikimedia Commons (desenho da Everkinetic)",
+    "autor": "Everkinetic",
+    "licenca": "CC BY-SA 3.0",
+    "origem": "https://commons.wikimedia.org/wiki/File:Air_bike_1.svg",
+    "licencaUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+   }
+  },
+  {
+   "id": "abdominal-maquina",
+   "nome": "Abdominal na máquina",
+   "grupo": "Abdômen",
+   "nomeEn": "Ab crunch machine",
+   "midia": null
+  },
+  {
+   "id": "giro-russo",
+   "nome": "Giro russo",
+   "grupo": "Abdômen",
+   "nomeEn": "Russian twist",
+   "midia": null
+  }
+ ]
+}

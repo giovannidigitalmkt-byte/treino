@@ -1,0 +1,19 @@
+/* Tela Exercícios. Classes com prefixo .exercicios- */
+.exercicios-voltar { padding-left: 4px; margin-left: -4px; margin-bottom: 4px; }
+.exercicios-mini { flex: none; width: 48px; height: 48px; border-radius: 10px; overflow: hidden; background: #FFFFFF; }
+.exercicios-mini img { width: 100%; height: 100%; object-fit: contain; }
+.exercicios-mini-vazia { background: var(--cartao-2); color: var(--texto-3); display: flex; align-items: center; justify-content: center; }
+.exercicios-texto { flex: 1; min-width: 0; }
+.exercicios-texto .muted { margin-left: 0; }
+.exercicios-ultimo { white-space: nowrap; font-size: 13px; text-align: right; }
+.exercicios-tem { margin-left: auto; display: inline-flex; align-items: center; gap: 4px; color: var(--destaque); font-size: 13px; white-space: nowrap; }
+.exercicios-chips { margin: 10px 0 12px; }
+.exercicios-nome { margin-top: 14px; }
+.exercicios-credito { font-size: 12px; margin: 6px 0 14px; }
+.exercicios-ultimo-peso { margin: 12px 0 0; font-size: 17px; }
+.exercicios-grafico-caixa { margin: 4px 0 8px; }
+.exercicios-grafico { width: 100%; height: auto; margin-top: 6px; }
+.exercicios-hist { justify-content: space-between; align-items: baseline; }
+.exercicios-hist-data { color: var(--texto-2); font-size: 14px; flex: none; }
+.exercicios-fim { margin-top: 28px; }
+.exercicios-usar { margin-top: 14px; }

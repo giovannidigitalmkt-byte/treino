@@ -1,0 +1,5 @@
+/* Tela Créditos. Classes com prefixo .creditos- */
+.creditos-voltar { padding-left: 4px; margin-left: -4px; }
+.creditos-item { word-break: break-word; }
+.creditos-nome { font-weight: 600; margin-bottom: 4px; }
+.creditos-item .muted { font-size: 13px; line-height: 1.5; }

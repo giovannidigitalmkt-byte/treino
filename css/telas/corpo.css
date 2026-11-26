@@ -1,0 +1,26 @@
+/* Tela Corpo. Classes com prefixo .corpo- */
+.corpo-nota { margin: 2px 0 14px; }
+.corpo-arquivo { position: absolute; width: 1px; height: 1px; opacity: 0; pointer-events: none; }
+.corpo-tirar { margin-top: 10px; }
+.corpo-poses { margin: 8px 0 4px; }
+.corpo-data { font-weight: 600; margin-bottom: 10px; }
+.corpo-miniaturas { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }
+.corpo-miniatura { position: relative; padding: 0; border: 0; border-radius: 10px; overflow: hidden; background: var(--cartao-2); aspect-ratio: 3 / 4; }
+.corpo-miniatura img { width: 100%; height: 100%; object-fit: cover; }
+.corpo-miniatura span { position: absolute; left: 0; right: 0; bottom: 0; padding: 14px 6px 5px; font-size: 12px; text-align: center; color: #fff; background: linear-gradient(transparent, rgba(0, 0, 0, 0.7)); }
+.corpo-aviso { margin: 10px 0 0; }
+.corpo-escolhas { margin-top: 10px; }
+.corpo-campo-data { margin-bottom: 10px; }
+.corpo-lado { margin: 0; }
+.corpo-lado img { width: 100%; aspect-ratio: 3 / 4; object-fit: cover; border-radius: 10px; background: var(--cartao-2); }
+.corpo-lado figcaption { margin-top: 6px; text-align: center; font-size: 13px; color: var(--texto-2); }
+.corpo-peso-form { display: flex; gap: 10px; }
+.corpo-pesos { margin-top: 10px; }
+.corpo-peso-data { margin-left: 0; flex: 1; }
+.corpo-peso-apagar { margin: -6px -8px -6px 0; }
+
+/* Visor da foto em tela grande (mora no <body>) */
+.corpo-visor { position: fixed; inset: 0; z-index: 35; display: flex; flex-direction: column; background: #000; padding: var(--topo) 0 var(--base); overflow-y: auto; }
+.corpo-visor-topo { display: flex; align-items: center; justify-content: space-between; padding: 10px 16px; }
+.corpo-visor-imagem { width: 100%; max-height: 62dvh; object-fit: contain; }
+.corpo-visor-base { padding: 14px 16px 24px; max-width: 560px; width: 100%; margin: 0 auto; }

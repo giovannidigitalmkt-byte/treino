@@ -1,0 +1,152 @@
+/* Tela Treino ao vivo. Classes com prefixo .treino- (a barra de baixo e a tela de resumo também). */
+
+.treino-tela { padding-bottom: 150px; }
+.treino-tela.com-descanso { padding-bottom: 290px; }
+.treino-tela.treino-resumo { padding-bottom: 24px; }
+
+/* Barra de cima */
+.treino-topo { display: flex; align-items: center; justify-content: space-between; gap: 8px; min-height: 52px; margin-bottom: 8px; }
+.treino-voltar { display: inline-flex; align-items: center; gap: 2px; min-height: 48px; padding: 0 10px 0 0; border: 0; background: none; color: var(--texto); font-size: 20px; font-weight: 700; }
+.treino-topo-dir { display: flex; align-items: center; gap: 10px; }
+.treino-relogio { display: inline-flex; align-items: center; gap: 6px; font-size: 20px; font-weight: 700; color: var(--destaque); font-variant-numeric: tabular-nums; }
+.treino-topo .botao-icone { font-size: 22px; line-height: 1; }
+
+/* Progresso */
+.treino-posicao { display: flex; align-items: center; gap: 10px; width: 100%; min-height: 44px; padding: 0; border: 0; background: none; color: var(--texto); text-align: left; }
+.treino-posicao-texto { font-size: 17px; font-weight: 700; }
+.treino-posicao .muted { margin-left: auto; }
+.treino-prog { height: 8px; border-radius: 999px; background: var(--cartao-2); overflow: hidden; }
+.treino-prog-cheia { height: 100%; border-radius: 999px; background: var(--destaque); transition: width 0.25s ease-out; }
+
+/* Exercício */
+.treino-exercicio { margin-top: 12px; }
+.treino-midia.midia-exercicio { aspect-ratio: 16 / 9; max-height: 210px; width: 100%; }
+.treino-nome { margin: 14px 0 4px; font-size: 28px; font-weight: 800; line-height: 1.15; letter-spacing: -0.02em; }
+.treino-aparelho { display: flex; align-items: center; gap: 8px; color: var(--texto-2); font-size: 15px; }
+.treino-aparelho svg { flex: none; color: var(--destaque); }
+.treino-dica { margin: 6px 0 0; font-size: 13px; }
+.treino-ultima { margin-top: 12px; font-size: 16px; font-variant-numeric: tabular-nums; }
+.treino-sugestao { display: flex; flex-direction: column; align-items: flex-start; gap: 4px; margin-top: 10px; }
+.treino-sugestao .muted { font-size: 13px; }
+.treino-chip-sugestao { min-height: 44px; border-color: var(--destaque); background: var(--destaque-fraco); color: var(--destaque); font-weight: 700; }
+
+/* Tabela de séries */
+.treino-tabela-area { margin-top: 14px; }
+.treino-tabela { display: flex; flex-direction: column; gap: 6px; }
+.treino-linha { display: grid; grid-template-columns: 56px 1fr 1fr 44px; align-items: center; gap: 4px; min-height: 52px; padding: 0 8px; border: 1.5px solid transparent; border-radius: 12px; background: var(--cartao); font-size: 20px; font-weight: 700; }
+.treino-linha > span { text-align: center; }
+.treino-cabecalho { min-height: 28px; background: none; font-size: 12px; font-weight: 600; color: var(--texto-2); text-transform: uppercase; letter-spacing: 0.04em; }
+.treino-linha.atual { border-color: var(--destaque); }
+.treino-linha.feita { color: var(--texto); }
+.treino-linha:not(.feita):not(.atual):not(.treino-cabecalho) { color: var(--texto-2); }
+.treino-linha.aquecimento .treino-col-serie { color: var(--alerta); }
+.treino-col-ok { display: flex; align-items: center; justify-content: center; color: var(--texto-3); }
+.treino-linha.feita .treino-col-ok { color: var(--destaque); }
+.treino-sem-series { margin: 8px 0; text-align: center; }
+.treino-extras { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; margin-top: 8px; }
+.treino-extras .botao { min-height: 44px; padding: 0 12px; font-size: 15px; }
+.treino-extras .chip { min-height: 44px; display: inline-flex; align-items: center; font-size: 15px; }
+
+/* Passos de peso e repetições */
+.treino-passos { display: flex; flex-direction: column; gap: 10px; margin-top: 10px; }
+.treino-passos .passo[hidden] { display: none; }
+.treino-passos .passo .valor { flex: 1; min-width: 0; padding: 4px 0; cursor: pointer; }
+.treino-valor-pequeno { font-size: 16px; }
+.treino-entrada { width: 100%; min-height: 44px; padding: 4px; text-align: center; font-size: 22px; font-weight: 700; font-variant-numeric: tabular-nums; }
+
+/* Anterior / Próximo / Finalizar */
+.treino-navegacao { display: flex; flex-direction: column; gap: 10px; margin-top: 16px; }
+
+/* Barra fixa de baixo: descanso e Concluir série */
+.treino-barra { position: fixed; left: 0; right: 0; bottom: 0; z-index: 12; padding: 10px 16px calc(var(--base) + 10px); background: rgba(14, 15, 18, 0.96); border-top: 0.5px solid var(--borda); backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px); }
+.treino-barra-interna { max-width: 528px; margin: 0 auto; display: flex; flex-direction: column; gap: 8px; }
+.treino-concluir { min-height: 56px; font-size: 18px; }
+.treino-depois { margin: 0; text-align: center; font-size: 13px; }
+.treino-acao { display: flex; flex-direction: column; gap: 6px; }
+body.treino-aberto #avisos { bottom: calc(var(--base) + 170px); }
+
+/* Descanso */
+.treino-descanso { padding: 10px 12px; border: 1px solid var(--destaque); border-radius: var(--raio); background: var(--cartao); }
+.treino-descanso .numero-grande { font-size: 44px; }
+.treino-descanso-botoes { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin-top: 8px; }
+.treino-descanso-botoes .botao { padding: 0 8px; }
+.treino-descanso.pronto { --fase-cor: #C8F25A; border-color: var(--fase-cor); background: var(--cartao); }
+.treino-descanso.pronto.fase-2 { --fase-cor: #F2D25A; }
+.treino-descanso.pronto.fase-3 { --fase-cor: #F29A4A; }
+.treino-descanso.pronto.fase-4 { --fase-cor: #F25A5A; }
+.treino-descanso.pronto .treino-descanso-botoes { grid-template-columns: 1fr 2fr; }
+.treino-descanso.pronto .botao { min-height: 56px; }
+.treino-descanso.pronto .treino-bora { font-size: 20px; font-weight: 800; }
+.treino-descanso.pronto .linha svg { color: var(--fase-cor); }
+.treino-descanso-texto { font-size: 22px; font-weight: 800; color: var(--fase-cor, var(--texto)); transition: color 0.25s; }
+
+/* Menu e sumário */
+.treino-folha { max-height: 80dvh; overflow-y: auto; }
+.treino-folha-titulo { font-weight: 700; }
+.treino-sumario { display: flex; flex-direction: column; gap: 6px; margin-bottom: 12px; }
+.treino-sumario-item { display: flex; align-items: center; gap: 12px; min-height: 52px; padding: 0 12px; border: 1.5px solid transparent; border-radius: 12px; background: var(--cartao-2); color: var(--texto); text-align: left; font-size: 16px; }
+.treino-sumario-item.atual { border-color: var(--destaque); }
+.treino-sumario-item.completo svg { color: var(--destaque); }
+.treino-sumario-numero { flex: none; width: 24px; color: var(--texto-2); font-weight: 700; }
+.treino-sumario-nome { flex: 1; min-width: 0; font-weight: 600; }
+
+/* Resumo */
+.treino-resumo-topo { display: flex; flex-direction: column; align-items: center; gap: 4px; padding: 12px 0 18px; text-align: center; }
+.treino-resumo-topo svg { color: var(--destaque); }
+.treino-resumo-topo .titulo-tela { margin: 6px 0 0; }
+.treino-resumo-topo p { margin: 0; }
+.treino-resumo-caixa { text-align: center; }
+.treino-resumo-caixa + .treino-resumo-caixa { margin-top: 0; }
+.treino-resumo-valor { margin-top: 4px; font-size: 28px; font-weight: 800; color: var(--destaque); }
+.treino-resumo-ano { margin: 14px 0 0; text-align: center; font-size: 17px; font-weight: 700; }
+.treino-resumo-descanso { margin: 6px 0 0; text-align: center; font-size: 15px; }
+.treino-resumo-item { padding: 12px 16px; border-bottom: 0.5px solid var(--borda); }
+.treino-resumo-item:last-child { border-bottom: 0; }
+.treino-resumo-nome { font-weight: 700; margin-bottom: 2px; }
+.treino-resumo-voltar { margin-top: 20px; }
+
+/* Zoeira do descanso: cartão sobre a área de cima, sem toque e sem foco */
+.zoeira-camada { position: fixed; left: 0; right: 0; top: calc(var(--topo) + 64px); z-index: 30; display: flex; justify-content: center; padding: 0 16px; pointer-events: none; transition: opacity 0.25s ease-in; }
+.zoeira-camada.saindo { opacity: 0; }
+.zoeira-cartao { --zoeira-cor: #C8F25A; display: flex; align-items: center; gap: 14px; width: 100%; max-width: 420px; padding: 14px 18px; border-radius: 18px; background: var(--zoeira-cor); color: #14170C; box-shadow: 0 10px 30px rgba(0, 0, 0, 0.45); }
+.zoeira-fase-2 { --zoeira-cor: #F2D25A; }
+.zoeira-fase-3 { --zoeira-cor: #F29A4A; }
+.zoeira-fase-4 { --zoeira-cor: #F25A5A; }
+.zoeira-icone { flex: none; display: flex; align-items: center; justify-content: center; width: 52px; height: 52px; border-radius: 50%; background: rgba(20, 23, 12, 0.12); }
+.zoeira-texto { min-width: 0; }
+.zoeira-titulo { font-size: 22px; font-weight: 800; line-height: 1.15; letter-spacing: -0.01em; }
+.zoeira-linha { margin-top: 2px; font-size: 15px; font-weight: 600; opacity: 0.8; }
+
+/* Fase 1 e 3: entra crescendo (pop de 0,5 a 1,08 e assenta em 1) */
+.zoeira-fase-1, .zoeira-fase-3 { animation: zoeira-pop 0.4s ease-out both; }
+@keyframes zoeira-pop { 0% { transform: scale(0.5); opacity: 0; } 70% { transform: scale(1.08); opacity: 1; } 100% { transform: scale(1); opacity: 1; } }
+/* Fase 2: cai de cima e balança (−4°, 3°, −2°, 0) */
+.zoeira-fase-2 { animation: zoeira-cai 0.9s ease-out both; }
+@keyframes zoeira-cai {
+  0% { transform: translateY(-70px) rotate(0deg); opacity: 0; }
+  30% { transform: translateY(0) rotate(-4deg); opacity: 1; }
+  50% { transform: translateY(0) rotate(3deg); }
+  70% { transform: translateY(0) rotate(-2deg); }
+  100% { transform: translateY(0) rotate(0deg); opacity: 1; }
+}
+/* Fase 3: o "zzz" flutua sem parar enquanto o cartão está na tela */
+.zoeira-fase-3 .zoeira-icone-svg { animation: zoeira-flutua 1.1s ease-in-out infinite; }
+@keyframes zoeira-flutua { 0%, 100% { transform: translateY(3px); opacity: 0.7; } 50% { transform: translateY(-5px); opacity: 1; } }
+/* Fase 4: treme de um lado para o outro 3 vezes */
+.zoeira-fase-4 { animation: zoeira-treme 0.7s ease-in-out both; }
+@keyframes zoeira-treme {
+  0% { transform: translateX(0); opacity: 0; }
+  8% { transform: translateX(0); opacity: 1; }
+  22% { transform: translateX(-10px); }
+  36% { transform: translateX(10px); }
+  50% { transform: translateX(-10px); }
+  64% { transform: translateX(10px); }
+  78% { transform: translateX(-10px); }
+  90% { transform: translateX(10px); }
+  100% { transform: translateX(0); opacity: 1; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .zoeira-camada { transition: none; }
+  .zoeira-cartao, .zoeira-icone-svg { animation: none !important; }
+}

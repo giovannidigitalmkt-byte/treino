@@ -1,0 +1,54 @@
+/* Tela Fichas. Classes com prefixo .fichas- */
+.fichas-bloco { margin-top: 14px; }
+.fichas-cartao { display: flex; align-items: center; gap: 10px; }
+.fichas-cartao-link { flex: 1; min-width: 0; color: inherit; text-decoration: none; display: block; }
+.fichas-cartao-titulo { font-size: 18px; font-weight: 700; margin-bottom: 2px; }
+.fichas-selo { display: inline-block; margin-top: 6px; padding: 3px 10px; border-radius: 999px; background: var(--cartao-2); border: 1px solid var(--borda); color: var(--alerta); font-size: 12px; }
+.fichas-ordem { display: flex; flex-direction: column; gap: 6px; }
+.fichas-gira svg { transform: rotate(180deg); }
+.fichas-nova { margin-top: 16px; }
+.fichas-voltar { padding-left: 4px; margin-left: -4px; }
+.fichas-dados-linha { display: flex; gap: 10px; }
+.fichas-campo-letra { width: 96px; flex: none; }
+.fichas-campo-titulo { flex: 1; min-width: 0; }
+.fichas-rodizio { min-height: 44px; }
+.fichas-itens { display: flex; flex-direction: column; gap: 10px; margin-top: 8px; }
+.fichas-itens .cartao + .cartao { margin-top: 0; }
+.fichas-item-topo { display: flex; align-items: center; gap: 10px; justify-content: space-between; }
+.fichas-item-nome { min-width: 0; }
+.fichas-item-titulo { font-size: 17px; font-weight: 600; }
+.fichas-passos { margin-top: 12px; }
+.fichas-item-acoes { display: flex; gap: 8px; margin-top: 12px; }
+.fichas-item-acoes .botao-perigo { margin-left: auto; }
+.fichas-adicionar { margin-top: 14px; }
+.fichas-fim { margin-top: 28px; }
+
+/* Seletor de exercício (tela inteira, mora no <body>) */
+.fichas-seletor { position: fixed; inset: 0; z-index: 35; overflow-y: auto; -webkit-overflow-scrolling: touch; background: var(--fundo); padding: calc(var(--topo) + 14px) 16px calc(var(--base) + 24px); max-width: 560px; margin: 0 auto; }
+.fichas-seletor-topo { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 12px; }
+.fichas-seletor-titulo { margin: 0; font-size: 22px; }
+.fichas-chips { margin: 10px 0 12px; }
+.fichas-resultados { margin-top: 12px; }
+.fichas-linha-texto { flex: 1; min-width: 0; }
+.fichas-na-ficha { margin-left: auto; display: inline-flex; align-items: center; gap: 4px; color: var(--destaque); font-size: 13px; }
+
+/* Rotinas prontas */
+.fichas-rotinas-entrada { margin-top: 10px; }
+.fichas-rotinas-dica { margin: 8px 0 0; text-align: center; font-size: 14px; }
+.fichas-rot-objetivos { display: flex; flex-direction: column; gap: 10px; }
+.fichas-rot-objetivo { display: block; width: 100%; text-align: left; color: inherit; border: 1px solid var(--borda); }
+.fichas-rot-objetivo + .fichas-rot-objetivo { margin-top: 0; }
+.fichas-rot-objetivo[aria-pressed="true"] { border-color: var(--destaque); background: var(--destaque-fraco); }
+.fichas-rot-objetivo-nome { font-size: 17px; font-weight: 700; margin-bottom: 2px; }
+.fichas-rot-chips .chip { padding: 12px 18px; font-size: 16px; min-height: 44px; }
+.fichas-rot-nota { margin: 8px 0 0; font-size: 14px; }
+.fichas-rot-previa { margin-bottom: 8px; }
+.fichas-rot-nome { font-size: 20px; font-weight: 700; margin-bottom: 4px; }
+.fichas-rot-aviso { margin-top: 8px; font-size: 13px; }
+.fichas-rot-previa .fichas-rot-ficha { margin-top: 10px; }
+.fichas-rot-ficha-titulo { font-size: 17px; font-weight: 700; }
+.fichas-rot-itens { list-style: none; margin: 10px 0 0; padding: 0; }
+.fichas-rot-itens li { display: flex; flex-direction: column; gap: 1px; padding: 8px 0; border-top: 1px solid var(--borda); }
+.fichas-rot-ex { font-size: 15px; }
+.fichas-rot-alvo { font-size: 13px; }
+.fichas-rot-usar { margin-top: 16px; min-height: 56px; font-size: 18px; }
